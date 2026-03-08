@@ -1,0 +1,26 @@
+[project]
+name = "guardrail-validated-clinical"
+version = "0.1.0"
+description = "Guardrail-validated clinical LLM summaries — HTI-1 compliant"
+requires-python = ">=3.11"
+
+dependencies = [
+    "openai>=1.30.0",
+    "instructor>=1.5.0",
+    "pydantic>=2.7.0",
+    "guardrails-ai>=0.5.0",
+    "python-dotenv>=1.0.0",
+    "pandas>=2.2.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ipykernel",
+    "notebook",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

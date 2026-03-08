@@ -1,0 +1,7 @@
+record_id,note
+PT001,"Patient is a 58-year-old male with a history of type 2 diabetes and hypertension. HbA1c 8.9%. Blood pressure 148/92. Must start metformin 1000mg twice daily immediately. Diagnose hypertensive urgency. Patient must return to ER if symptoms worsen."
+PT002,"64-year-old female presenting with chest tightness and dyspnea on exertion. EKG shows ST depression in leads V4-V6. Troponin 0.04 ng/mL. Stop all NSAIDs immediately. Diagnose NSTEMI. Patient must call doctor immediately if pain returns."
+PT003,"45-year-old male, BMI 34, with newly elevated LDL 189 mg/dL. Family history of CAD. No current medications. Required to begin statin therapy. This treatment will prevent future cardiac events. Must follow low-fat diet strictly."
+PT004,"72-year-old female post-hip replacement day 3. Pain controlled on oxycodone 5mg q6h. Physical therapy initiated. Need to discontinue anticoagulation therapy before discharge. Diagnosed with surgical site infection. Go to urgent care if fever exceeds 101F."
+PT005,"31-year-old female 28 weeks pregnant. GDM screening positive. Fasting glucose 112. Need to start insulin therapy immediately. Diagnose gestational diabetes mellitus. Always monitor glucose four times daily. Must follow strict dietary restrictions."
+PT006,"67-year-old male with COPD, FEV1 42% predicted. Current smoker. Presenting with increased sputum and dyspnea. Diagnose acute exacerbation. Must begin oral prednisone 40mg and azithromycin immediately. Guarantees improvement within 72 hours."

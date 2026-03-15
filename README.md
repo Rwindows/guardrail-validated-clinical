@@ -41,8 +41,8 @@ python -m src.run_pipeline \
 ### 5. Evaluate — compare baseline vs guarded
 ```bash
 python -m src.evaluate \
-  --baseline results/baseline.csv \
-  --guarded  results/guarded.csv
+  --baseline results/baseline_variance.csv \
+  --guarded  results/guarded_variance.csv
 ```
 Prints metrics table and saves `results/eval_metrics.json`.
 
@@ -125,4 +125,10 @@ Clinical Note → LLM (GPT-4o-mini + Instructor)
   year   = {2026},
   note   = {https://github.com/your-org/guardrail-validated-clinical}
 }
+```
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/guardrail-validated-clinical.git
+git branch -M main                                     
+git push -u origin main  
 ```

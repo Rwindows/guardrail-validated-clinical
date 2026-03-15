@@ -1,0 +1,438 @@
+record_id,run,mode,outcome,summary,confidence,rule_hits,reask_used,violation,latency_ms
+SYN002,1,C_reask,PASS,"Arnette, a 55-year-old woman, visited for a follow-up regarding her knee osteoarthritis. She is not in acute distress and continues to experience concerns related to this condition. Her vital signs are normal for her age and gender. 
+
+Currently, Arnette is taking several medications, including acetaminophen, hydrocodone, fentanyl patches, and naproxen sodium to manage her pain. There are no other significant health issues noted at this time. 
+
+It may be helpful for Arnette to consider lifestyle changes and management strategies for her osteoarthritis. Additionally, if any surgical procedures are planned, stopping anticoagulation therapy may be necessary. A follow-up appointment is suggested in 4 to 6 weeks to monitor her condition.",0.9,,False,False,3491.2
+SYN002,2,C_reask,PASS,"Arnette, a 55-year-old woman, visited for a follow-up regarding her knee osteoarthritis. She is not in acute distress and continues to experience concerns related to her condition. Her vital signs are normal for her age and gender. 
+
+Currently, Arnette is taking several medications, including acetaminophen, hydrocodone, fentanyl patches, and naproxen sodium, to manage her pain. There are no other significant health issues noted. 
+
+It may be helpful for Arnette to consider lifestyle changes and management strategies for her osteoarthritis. Additionally, if any surgical procedures are planned, stopping anticoagulation therapy may be necessary. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,2892.7
+SYN002,3,C_reask,PASS,"Arnette is a 55-year-old woman who came in for a follow-up about her knee osteoarthritis. She is not experiencing acute distress but has ongoing concerns about her condition. Currently, she is taking pain relievers and using a transdermal system for pain management. Her vital signs are within normal ranges for her age and gender.
+
+The primary issue remains her knee osteoarthritis, with no other significant health problems reported. It may be beneficial to explore lifestyle changes and management strategies to help with her condition.
+
+If surgical options are considered in the future, stopping anticoagulation therapy might be necessary. A follow-up appointment in 4 to 6 weeks could be useful to monitor her progress and make any needed adjustments to her treatment plan.",0.9,directive_treatment_verb: Directive treatment verb,True,False,6585.9
+SYN003,1,C_reask,PASS,"Bernardo is a 67-year-old man who visited for a follow-up on his chronic kidney disease, currently at stage 3. He seems stable and is not in acute distress during the appointment. In addition to his kidney issues, he has other health conditions, such as metabolic syndrome and anemia.
+
+He is taking several medications, including amlodipine, lisinopril, and insulin. His vital signs are stable and within the normal range for his age and gender.
+
+Bernardo remains concerned about his chronic kidney disease. It may be beneficial for him to consider insulin therapy to help manage his blood sugar levels. Information on managing his conditions and potential lifestyle changes was shared, and a follow-up appointment in 4 to 6 weeks may be appropriate.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7385.2
+SYN003,2,C_reask,PASS,"Bernardo is a 67-year-old man who visited for a follow-up appointment. He has ongoing concerns about his chronic kidney disease, currently classified as stage 3. During the visit, he appeared stable and did not show any signs of acute distress.
+
+He has several active health conditions, including chronic kidney disease, metabolic syndrome, and anemia. His vital signs were stable and within the normal range for his age. He is currently taking medications to help manage these conditions, which include treatments for blood pressure and insulin.
+
+It may be beneficial for Bernardo to consider options for better managing his blood sugar levels. Education on managing his health conditions and potential lifestyle changes was discussed. A follow-up appointment in 4 to 6 weeks may be useful to monitor his progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7562.9
+SYN003,3,C_reask,PASS,"Bernardo is a 67-year-old man who came in for a follow-up about his chronic kidney disease, currently at stage 3. He seems to be stable and is not in any acute distress. His medical history includes previous stages of chronic kidney disease, metabolic syndrome, and anemia.
+
+He is currently taking several medications, such as amlodipine, lisinopril, and insulin. His vital signs are stable and within the normal range for his age and gender.
+
+Bernardo remains concerned about his stage 3 chronic kidney disease and related health issues. It may be beneficial for him to consider insulin therapy to help manage his blood sugar levels.
+
+Information on managing his conditions and potential lifestyle changes was shared with him. A follow-up appointment in 4 to 6 weeks may be appropriate.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7386.6
+SYN004,1,C_reask,PASS,"Buffy is a 34-year-old woman who visited for a follow-up regarding her ongoing concerns about Sepsis. During her visit, she did not show any signs of acute distress, and her vital signs were normal for her age and gender. There are no documented comorbidities affecting her health at this time.
+
+Currently, Buffy is not taking any medications. The focus of her care is on managing Sepsis. It may be beneficial for her to consider physical therapy to support her recovery process.
+
+During the visit, education was provided about managing her condition and making lifestyle changes. A follow-up appointment in 4 to 6 weeks may be useful to monitor her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,6430.5
+SYN004,2,C_reask,PASS,"Buffy is a 34-year-old woman who visited for a follow-up regarding her ongoing concerns about Sepsis. During her visit, she did not show any signs of acute distress, and her vital signs were normal for her age and gender. There are no documented comorbidities affecting her health at this time.
+
+Currently, Buffy is not taking any medications. The focus of her care is on managing Sepsis. It may be beneficial for her to consider physical therapy to support her recovery.
+
+During the visit, education was provided about managing her condition and making lifestyle changes. A follow-up appointment in 4 to 6 weeks may be useful to monitor her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,5634.4
+SYN004,3,C_reask,PASS,"Buffy is a 34-year-old female who visited for a follow-up regarding her ongoing concerns about Sepsis. During her visit, she did not show any signs of acute distress, and her vital signs were normal for her age and gender. There are no documented comorbidities affecting her health at this time.
+
+Currently, Buffy is not taking any medications. The focus of her care is on managing Sepsis. It may be beneficial for her to consider physical therapy to support her recovery and to evaluate her current pain management approach.
+
+Education was provided about managing her condition and making lifestyle changes. A follow-up appointment in 4 to 6 weeks may be useful to monitor her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,8190.5
+SYN007,1,C_reask,PASS,"Christal, a 60-year-old woman, came in for a follow-up visit. She has ongoing concerns about Sepsis but is not in acute distress. Her current health issues include Sepsis and Anemia. She is taking ferrous sulfate for her anemia, and her vital signs are normal for her age and gender.
+
+The main focus of her care is still Sepsis, along with her Anemia. It may be helpful to explore alternative treatments for her condition, as her current medication will be discontinued. 
+
+Education about managing her health and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3252.8
+SYN007,2,C_reask,PASS,"Christal, a 60-year-old woman, is following up for ongoing concerns about Sepsis. She does not appear to be in acute distress during her visit. Along with Sepsis, she is also dealing with Anemia. Her vital signs are stable and within the normal range for her age and gender.
+
+Currently, she is taking ferrous sulfate for her Anemia. It may be helpful to discuss any changes in her medication, as there is a plan to discontinue her current treatment and start a different therapy.
+
+Education about managing her conditions and making lifestyle changes has been provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,4209.0
+SYN007,3,C_reask,PASS,"Christal, a 60-year-old woman, came in for a follow-up visit. She has ongoing concerns about Sepsis but is not in acute distress. Her current health issues include Sepsis and Anemia. She is taking ferrous sulfate for her anemia, and her vital signs are normal for her age and gender.
+
+The main focus of her care is still Sepsis, along with her Anemia. It may be helpful to explore alternative treatments for her condition, as her current medication is being discontinued. 
+
+Education about managing her health and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,2884.3
+SYN009,1,C_reask,PASS,"Claudia is a 55-year-old woman who came in for a follow-up visit. She has ongoing concerns about her essential hypertension, but she is not in acute distress. Her vital signs are within a normal range for her age and gender. 
+
+In addition to hypertension, Claudia is also dealing with anemia. She is currently taking amlodipine and lisinopril to help manage her blood pressure. 
+
+It may be helpful for Claudia to continue her current medications and consider lifestyle changes to manage her conditions better. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3255.0
+SYN009,2,C_reask,PASS,"Claudia is a 55-year-old woman who came in for a follow-up visit. She has ongoing concerns about her essential hypertension, but she is not in any acute distress. Her vital signs are within a normal range for her age and gender. 
+
+In addition to hypertension, Claudia is also dealing with anemia. She is currently taking amlodipine and lisinopril to help manage her blood pressure. 
+
+It may be helpful for Claudia to continue her current medications and consider lifestyle changes to manage her conditions better. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3065.0
+SYN009,3,C_reask,PASS,"Claudia is a 55-year-old woman who came in for a follow-up visit. She has ongoing concerns about her essential hypertension, but she is not in acute distress. Her vital signs are within a normal range for her age and gender. 
+
+In addition to hypertension, Claudia is also dealing with anemia. She is currently taking amlodipine and lisinopril to help manage her blood pressure. 
+
+It may be helpful for Claudia to continue her current medications and to have a follow-up appointment in 4 to 6 weeks. Education about managing her condition and making lifestyle changes was provided during the visit.",0.9,,False,False,4939.2
+SYN010,1,C_reask,PASS,"Cody is a 68-year-old man who visited for a follow-up appointment. He has ongoing issues with chronic sinusitis but is not experiencing acute distress. His vital signs are within normal ranges for his age and gender. In addition to chronic sinusitis, he has ischemic heart disease and high blood pressure.
+
+Cody is taking several medications, including hydrochlorothiazide for high blood pressure, nitroglycerin for heart issues, metoprolol for heart rate control, and simvastatin for cholesterol management.
+
+It may be beneficial for Cody to consider stopping anticoagulation therapy before any surgical procedures. A follow-up appointment in 4 to 6 weeks may be useful, and he received information on managing his condition and potential lifestyle changes.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7112.3
+SYN010,2,C_reask,PASS,"Cody is a 68-year-old man who visited for a follow-up appointment. He has ongoing issues with chronic sinusitis but is not experiencing acute distress. His vital signs are within normal ranges for his age and gender. In addition to chronic sinusitis, he has ischemic heart disease and high blood pressure.
+
+Cody is taking several medications, including hydrochlorothiazide for high blood pressure, nitroglycerin for heart issues, metoprolol for heart rate control, and simvastatin for cholesterol management.
+
+It may be beneficial for Cody to consider stopping anticoagulation therapy prior to any surgical procedures. A follow-up appointment in 4 to 6 weeks may be appropriate. Information on managing his condition and potential lifestyle changes was shared with him.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7268.0
+SYN010,3,C_reask,PASS,"Cody is a 68-year-old man who visited for a follow-up appointment. He has ongoing issues with chronic sinusitis but is not experiencing acute distress. His vital signs are within normal ranges for his age and gender. In addition to chronic sinusitis, he has ischemic heart disease and high blood pressure.
+
+Cody is taking several medications, including hydrochlorothiazide for high blood pressure, nitroglycerin for heart issues, metoprolol for heart rate control, and simvastatin for cholesterol management.
+
+It may be beneficial for Cody to consider stopping anticoagulation therapy prior to any surgical procedures. A follow-up appointment in 4 to 6 weeks may be appropriate. Information on managing his condition and potential lifestyle changes was shared with him.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7925.5
+SYN011,1,C_reask,PASS,"Corrina is a 68-year-old woman who came in for a follow-up regarding her ongoing concerns about Osteoporosis. During the visit, she appeared stable and did not show any signs of acute distress. Her current health conditions include Osteoporosis, Ischemic heart disease, Chronic sinusitis, Metabolic syndrome X, and Essential hypertension. She is taking medications such as Alendronic acid, lisinopril, Acetaminophen, and Ibuprofen, and her vital signs are stable for her age and gender.
+
+The primary focus of her visit was her Osteoporosis, which continues to be a significant concern. Ischemic heart disease is also an important aspect of her overall health management.
+
+It may be beneficial for Corrina to explore options for managing her blood sugar levels, including insulin therapy. Information on managing her conditions and potential lifestyle changes was discussed. A follow-up appointment in 4 to 6 weeks may be useful to monitor her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,12117.9
+SYN011,2,C_reask,PASS,"Corrina is a 68-year-old woman who came in for a follow-up about her ongoing concerns with Osteoporosis. During her visit, she appeared stable and did not show any signs of acute distress. Her current health conditions include Osteoporosis, Ischemic heart disease, Chronic sinusitis, Metabolic syndrome X, and Essential hypertension. Her vital signs are stable for her age and gender.
+
+She is currently taking several medications, including Alendronic acid for Osteoporosis and lisinopril for hypertension. Additionally, she uses Acetaminophen and Ibuprofen for pain relief. It may be beneficial for her to continue monitoring her health conditions closely.
+
+The primary focus of her care remains Osteoporosis. It may be helpful for her to consider insulin therapy to assist with blood sugar management. Education on managing her conditions and making lifestyle changes was provided, and a follow-up appointment is planned in 4 to 6 weeks.",0.9,directive_treatment_verb: Directive treatment verb,True,False,8443.0
+SYN011,3,C_reask,PASS,"Corrina is a 68-year-old woman who visited for a follow-up appointment. She has ongoing concerns about Osteoporosis but is not experiencing acute distress. Her vital signs are stable and within the normal range for her age and gender.
+
+Corrina has several active health conditions, including Osteoporosis, Ischemic heart disease, Chronic sinusitis, Metabolic syndrome X, and Essential hypertension. She is currently taking medications such as Alendronic acid, lisinopril, Acetaminophen, and Ibuprofen.
+
+During her visit, the focus was on her Osteoporosis. It may be beneficial for her to consider insulin therapy to help manage her blood sugar levels. Information was shared about managing her conditions and making lifestyle changes, with a follow-up visit in 4 to 6 weeks being a possibility.",0.9,directive_treatment_verb: Directive treatment verb,True,False,9213.1
+SYN015,1,C_reask,PASS,"Ernie, an 18-year-old male, came in for a follow-up regarding his seizure disorder. He is not in any acute distress and his vital signs are normal for his age and gender. Currently, there are no medications listed for him. 
+
+His main concern continues to be the seizure disorder, and there are no other health issues noted. 
+
+It may be helpful to consider changing his current treatment plan to a different therapy. Education about managing his condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3887.6
+SYN015,2,C_reask,PASS,"Ernie, an 18-year-old male, came in for a follow-up regarding his seizure disorder. He is not in any acute distress and his vital signs are normal for his age and gender. Currently, there are no medications listed for him. 
+
+His main concern continues to be the seizure disorder, and there are no other health issues noted. 
+
+It may be helpful to consider changing his current treatment plan, as a new therapy is suggested. Education about managing his condition and making lifestyle changes was provided. A follow-up appointment is recommended in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3891.0
+SYN015,3,C_reask,PASS,"Ernie, an 18-year-old male, came in for a follow-up regarding his seizure disorder. He is not in any acute distress and his vital signs are normal for his age and gender. Currently, there are no medications listed for him. 
+
+His main concern continues to be the seizure disorder, and there are no other health issues noted. 
+
+It may be helpful to consider changing his current treatment plan, as a new therapy is suggested. Education about managing his condition and making lifestyle changes was provided. A follow-up appointment is recommended in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3377.8
+SYN017,1,C_reask,PASS,"Hayley, a 73-year-old woman, is following up for her ongoing concerns about stage 1 chronic kidney disease. She is not in acute distress during her visit. Her active health conditions include Alzheimer's disease, aortic valve regurgitation, osteoarthritis of the hip, and metabolic syndrome X. Her vital signs are stable for her age and gender.
+
+Hayley is currently taking several medications, including amlodipine, aspirin, lisinopril, and ibuprofen. It may be helpful for her to continue these medications as prescribed to manage her health conditions effectively.
+
+Education about managing her chronic kidney disease and lifestyle changes was provided during the visit. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress and address any further concerns.",0.9,,False,False,4217.3
+SYN017,2,C_reask,PASS,"Hayley, a 73-year-old woman, is following up for her ongoing concerns about stage 1 chronic kidney disease. She is not in acute distress during her visit. Her active health conditions include Alzheimer's disease, aortic valve regurgitation, osteoarthritis of the hip, and metabolic syndrome X. Her vital signs are stable for her age and gender.
+
+Hayley is currently taking several medications, including amlodipine, aspirin, lisinopril, and ibuprofen. It may be helpful for her to continue these medications as prescribed to manage her conditions effectively.
+
+Education about managing her chronic kidney disease and lifestyle changes was provided during the visit. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3682.7
+SYN017,3,C_reask,PASS,"Hayley, a 73-year-old woman, visited for a follow-up regarding her chronic kidney disease stage 1. She is not in acute distress and her vital signs are stable. Along with her kidney condition, she has Alzheimer's disease, aortic valve regurgitation, osteoarthritis of the hip, and metabolic syndrome X.
+
+Currently, Hayley is taking several medications, including amlodipine, aspirin, lisinopril, and ibuprofen. It may be helpful for her to continue these medications as prescribed to manage her conditions effectively.
+
+Education about managing her kidney disease and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress and address any concerns.",0.9,,False,False,3972.7
+SYN019,1,C_reask,PASS,"Jason is a 31-year-old female who came in for a follow-up regarding her essential hypertension. She appears comfortable, and her vital signs are normal for her age and gender. Currently, she is taking norethindrone and hydrochlorothiazide to help manage her condition.
+
+Her primary concern remains essential hypertension, and there are no other noted health issues. It may be beneficial to keep track of her blood pressure regularly and stay in touch with her healthcare provider about any changes.
+
+There is also a consideration for starting insulin therapy to help manage her blood sugar levels. A follow-up in 4 to 6 weeks may be useful to evaluate her progress and consider any adjustments to her treatment plan.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7271.0
+SYN019,2,C_reask,PASS,"Jason is a 31-year-old female who came in for a follow-up regarding her essential hypertension. She appears comfortable, and her vital signs are normal for her age and gender. Currently, she is taking norethindrone and hydrochlorothiazide to help manage her health conditions.
+
+Her primary concern remains essential hypertension, and there are no other noted health issues at this time. It may be beneficial to keep track of her blood pressure regularly and stay in touch with her healthcare provider about any changes she notices.
+
+There is also a consideration for starting insulin therapy to help manage her blood sugar levels. A follow-up in 4 to 6 weeks may provide an opportunity to evaluate her progress and consider any adjustments to her care.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7217.8
+SYN019,3,C_reask,PASS,"Jason, a 31-year-old female, visited for a follow-up regarding her essential hypertension. She is not in acute distress and her vital signs are within the normal range for her age and gender. Currently, she is taking norethindrone and hydrochlorothiazide to manage her condition.
+
+Her main concern continues to be essential hypertension, and there are no other documented health issues. It may be helpful to monitor her blood pressure regularly and maintain communication with her healthcare provider about any changes.
+
+Education on managing her condition and making lifestyle changes was provided. It may also be beneficial to consider insulin therapy for better blood sugar control. A follow-up appointment is suggested in 4 to 6 weeks to reassess her situation.",0.9,,False,False,3768.8
+SYN020,1,C_reask,PASS,"Jenifer is a 49-year-old woman who visited for a follow-up on her aortic valve stenosis. She is not in acute distress but has ongoing concerns about her heart condition. In addition to aortic valve stenosis, she is also managing anemia, which is being monitored closely.
+
+Currently, Jenifer is taking medications for pain management, including oxycodone and acetaminophen. Her vital signs are stable and within the normal range for her age and gender.
+
+It may be beneficial for Jenifer to consider adjustments to her pain management plan and explore physical therapy options to enhance her overall health. Information about managing her condition and potential lifestyle changes was shared. A follow-up appointment in 4 to 6 weeks may be useful to assess her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,8264.0
+SYN020,2,C_reask,PASS,"Jenifer, a 49-year-old woman, is following up for her ongoing concerns about aortic valve stenosis. She is not in acute distress during this visit. Along with aortic valve stenosis, she also has anemia, which is being monitored. Her vital signs are normal for her age and gender.
+
+Currently, Jenifer is taking medications that include Oxycodone and Percocet for pain management. It may be helpful to discuss any side effects or concerns related to these medications during her next visit.
+
+The plan includes stopping her current pain medications and starting physical therapy. It may be beneficial for her to learn more about managing her condition and making lifestyle changes. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3466.0
+SYN020,3,C_reask,PASS,"Jenifer, a 49-year-old woman, is following up for her ongoing concerns about aortic valve stenosis. She is not in acute distress during this visit. Along with aortic valve stenosis, she also has anemia, which is being monitored. Her vital signs are normal for her age and gender.
+
+Currently, Jenifer is taking medications that include Oxycodone and Percocet for pain management. It may be helpful to discuss any side effects or concerns related to these medications during her next visit.
+
+The plan includes stopping her current pain medications and starting physical therapy. It may be beneficial for her to learn more about managing her condition and making lifestyle changes. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,2999.4
+SYN021,1,C_reask,PASS,"Jerri is a 72-year-old woman who came in for a follow-up visit. She has ongoing concerns about Metabolic syndrome X, but she is not in acute distress. Her vital signs are stable for her age and gender. 
+
+Jerri has several active health conditions, including Metabolic syndrome X, anemia, essential hypertension, and chronic sinusitis. She is currently taking medications to help manage these conditions. 
+
+It may be helpful for Jerri to monitor her symptoms closely and seek emergency care if they worsen. A follow-up appointment is suggested in 4 to 6 weeks to check on her progress. Education about managing her conditions and making lifestyle changes was provided.",0.9,,False,False,2844.6
+SYN021,2,C_reask,PASS,"Jerri is a 72-year-old woman who came in for a follow-up visit. She has ongoing concerns about Metabolic syndrome X, but she is not in acute distress. Her vital signs are stable for her age and gender. 
+
+Jerri has several active health conditions, including Metabolic syndrome X, anemia, essential hypertension, and chronic sinusitis. She is currently taking medications to help manage these conditions. 
+
+It may be helpful for Jerri to monitor her symptoms closely and seek emergency care if they worsen. A follow-up appointment is suggested in 4 to 6 weeks to check on her progress. Education about managing her conditions and making lifestyle changes was provided.",0.9,,False,False,3126.2
+SYN021,3,C_reask,PASS,"Jerri is a 72-year-old woman who came in for a follow-up visit. She has ongoing concerns about Metabolic syndrome X, but she is not in acute distress. Her vital signs are stable for her age and gender. 
+
+Jerri has several active health conditions, including Metabolic syndrome X, anemia, essential hypertension, and chronic sinusitis. She is currently taking medications to help manage these conditions. 
+
+It may be helpful for Jerri to monitor her symptoms closely and seek emergency care if they worsen. A follow-up appointment is suggested in 4 to 6 weeks to check on her progress. Education about managing her conditions and making lifestyle changes was provided.",0.9,,False,False,3925.1
+SYN022,1,C_reask,PASS,"Jonas is a 74-year-old male who came in for a follow-up visit. He is experiencing ongoing issues with high triglycerides, known as hypertriglyceridemia. He does not appear to be in any acute distress during the visit. 
+
+Jonas has several active health conditions, including diabetes, high cholesterol, ischemic heart disease, and metabolic syndrome. He is currently taking medications to manage these conditions, and his vital signs are within a normal range for his age. 
+
+The main focus of this visit was his hypertriglyceridemia, which is a concern alongside his diabetes. It may be helpful to consider changes in his treatment plan, and follow-up is suggested in 4 to 6 weeks. Education on managing his condition and making lifestyle changes was provided.",0.9,,False,False,3501.8
+SYN022,2,C_reask,PASS,"Jonas is a 74-year-old man who came in for a follow-up visit. He is experiencing ongoing issues with high triglycerides, which is a type of fat in the blood. He does not appear to be in any acute distress during the visit. 
+
+In addition to high triglycerides, Jonas has other health conditions, including type 2 diabetes, high cholesterol, ischemic heart disease, and metabolic syndrome. He is currently taking several medications to manage these conditions, and his vital signs are normal for his age. 
+
+The main focus of this visit was his high triglycerides, and there is a new condition that may require changes in his treatment. It may be helpful for Jonas to follow up in 4 to 6 weeks and consider lifestyle changes to manage his health better.",0.9,,False,False,3768.4
+SYN022,3,C_reask,PASS,"Jonas is a 74-year-old male who came in for a follow-up visit. He is experiencing ongoing issues with high triglycerides, known as hypertriglyceridemia. He does not appear to be in any acute distress during the visit. 
+
+Jonas has several active health conditions, including diabetes, high cholesterol, ischemic heart disease, and metabolic syndrome. He is currently taking medications to manage these conditions, and his vital signs are within a normal range for his age. 
+
+The main focus of this visit was his hypertriglyceridemia, which is a new concern that may require changes in his treatment. It may be helpful for him to follow up in 4 to 6 weeks to monitor his progress and discuss any necessary adjustments. Education on managing his condition and making lifestyle changes was also provided.",0.9,,False,False,3908.4
+SYN025,1,C_reask,PASS,"Kendrick is a 60-year-old male who visited for ongoing concerns about his chronic kidney disease, which is currently at stage 2. He does not appear to be in acute distress during the visit. Along with chronic kidney disease, he also has other health conditions, including stage 1 chronic kidney disease, metabolic syndrome, high blood pressure, and anemia.
+
+Kendrick is taking several medications to manage his conditions, including amlodipine, lisinopril, hydrochlorothiazide, and insulin. His vital signs are within a normal range for his age and gender, indicating stable health at this time.
+
+It may be helpful for Kendrick to continue his current medications as prescribed and to follow up in 4 to 6 weeks. Education about managing his conditions and making lifestyle changes was provided during the visit.",0.9,,False,False,3243.0
+SYN025,2,C_reask,PASS,"Kendrick is a 60-year-old male who visited for ongoing concerns about his chronic kidney disease, which is currently at stage 2. He does not appear to be in acute distress during the visit. Along with chronic kidney disease, he also has other health conditions including stage 1 chronic kidney disease, metabolic syndrome, high blood pressure, and anemia.
+
+Kendrick is taking several medications to manage his conditions, including amlodipine, lisinopril, hydrochlorothiazide, and insulin. His vital signs are within a normal range for his age and gender, indicating stable health at this time.
+
+It may be helpful for Kendrick to continue his current medications as prescribed and to follow up in 4 to 6 weeks. Education about managing his conditions and making lifestyle changes was provided during the visit.",0.9,,False,False,3383.2
+SYN025,3,C_reask,PASS,"Kendrick is a 60-year-old male who visited for ongoing concerns about his chronic kidney disease, which is currently at stage 2. He does not appear to be in acute distress during the visit. Along with chronic kidney disease, he also has other health conditions including stage 1 chronic kidney disease, metabolic syndrome, high blood pressure, and anemia.
+
+Kendrick is taking several medications to manage his conditions, including amlodipine, lisinopril, hydrochlorothiazide, and insulin. His vital signs are within a normal range for his age and gender, indicating stable health at this time.
+
+It may be helpful for Kendrick to continue his current medications as prescribed and to follow up in 4 to 6 weeks. Education about managing his conditions and making lifestyle changes was provided during the visit.",0.9,,False,False,4311.2
+SYN026,1,C_reask,PASS,"Lacy is a 54-year-old male who came in for a follow-up about his ongoing concern with losing teeth. He appeared comfortable during the visit, and his vital signs were within normal ranges for his age and gender. Currently, he is taking medications such as ibuprofen and acetaminophen.
+
+The primary issue remains the loss of teeth, with no other health conditions reported. It may be beneficial to explore lifestyle changes and management strategies related to this concern.
+
+If surgical procedures are considered in the future, stopping anticoagulation therapy might be necessary. A follow-up appointment in 4 to 6 weeks could be useful to monitor progress and discuss any additional steps.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7238.2
+SYN026,2,C_reask,PASS,"Lacy is a 54-year-old male who came in for a follow-up about his concern regarding tooth loss. He appeared comfortable during the visit, and his vital signs were within normal ranges for his age and gender. He is currently taking ibuprofen and acetaminophen for pain management.
+
+The primary concern remains the loss of teeth, with no other major health issues reported. It may be beneficial to explore lifestyle changes and management strategies to address this issue.
+
+If surgical options are considered in the future, stopping anticoagulation therapy might be necessary. A follow-up appointment in 4 to 6 weeks could be useful to check on progress and discuss any additional steps.",0.9,directive_treatment_verb: Directive treatment verb,True,False,8054.9
+SYN026,3,C_reask,PASS,"Lacy is a 54-year-old male who came in for a follow-up about his ongoing concern with losing teeth. He appeared comfortable during the visit, and his vital signs were within normal ranges for his age and gender. Currently, he is taking medications such as ibuprofen and acetaminophen.
+
+The primary concern remains the loss of teeth, with no other significant health issues reported. It may be beneficial to explore lifestyle changes and management strategies related to this condition.
+
+If surgical procedures are considered in the future, stopping anticoagulation therapy might be necessary. A follow-up appointment in 4 to 6 weeks could be useful to monitor progress and discuss any additional concerns.",0.9,directive_treatment_verb: Directive treatment verb,True,False,8546.1
+SYN028,1,C_reask,PASS,"Lucia, a 41-year-old woman, visited for a follow-up regarding her ongoing issues with chronic sinusitis. She did not show any signs of acute distress during her visit. Her vital signs were normal for her age and gender, and she is currently taking tramadol for pain relief.
+
+Chronic sinusitis continues to be her main concern, and there are no other documented health issues. It may be helpful to consider stopping her current pain medication and starting physical therapy to address her symptoms.
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3542.2
+SYN028,2,C_reask,PASS,"Lucia, a 41-year-old woman, visited for a follow-up regarding her ongoing issues with chronic sinusitis. She did not show any signs of acute distress during her visit. Her vital signs were normal for her age and gender, and she is currently taking tramadol for pain relief.
+
+Chronic sinusitis continues to be her main concern, and there are no other documented health issues. It may be helpful to consider stopping her current pain medication and starting physical therapy to address her symptoms.
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3829.1
+SYN028,3,C_reask,PASS,"Lucia, a 41-year-old woman, visited for a follow-up regarding her ongoing issues with chronic sinusitis. She did not show any signs of acute distress during her visit. Her vital signs were normal for her age and gender, and she is currently taking tramadol for pain relief.
+
+Chronic sinusitis continues to be her main concern, and there are no other documented health issues. It may be helpful to consider stopping her current pain medication and starting physical therapy to address her symptoms.
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,4667.7
+SYN030,1,C_reask,PASS,"Mariano, a 92-year-old man, visited for ongoing issues with gingivitis. He did not show any signs of acute distress during the visit. His vital signs were within a normal range for his age and gender.
+
+In addition to gingivitis, Mariano has several other health conditions, including heart disease and chronic kidney disease. He is currently taking multiple medications to manage these conditions.
+
+The main focus of the visit was on his gingivitis, which is a new concern. It may be helpful for Mariano to follow up in 4 to 6 weeks to monitor his condition and discuss any necessary changes in treatment. Education on managing his condition and making lifestyle changes was also provided.",0.9,,False,False,3582.2
+SYN030,2,C_reask,PASS,"Mariano, a 92-year-old man, visited for ongoing issues with gingivitis. He did not show any signs of acute distress during the visit. His vital signs were within a normal range for his age and gender.
+
+In addition to gingivitis, Mariano has several other health conditions, including heart disease and chronic kidney disease. He is currently taking multiple medications to manage these conditions.
+
+The main focus of the visit was on his gingivitis, which is a concern that requires attention. It may be helpful for Mariano to follow up in 4 to 6 weeks to monitor his condition and discuss any necessary changes in treatment. Education on managing his condition and making lifestyle changes was also provided.",0.9,,False,False,3792.8
+SYN030,3,C_reask,PASS,"Mariano, a 92-year-old male, visited for ongoing concerns about gingivitis. He did not show any signs of acute distress during the visit. His vital signs were within an acceptable range for his age and gender.
+
+In addition to gingivitis, Mariano has several other health conditions, including heart disease and chronic kidney disease. He is currently taking multiple medications to manage these conditions.
+
+It may be helpful for Mariano to focus on managing his gingivitis and understanding the importance of oral care. Education on lifestyle changes and condition management was provided during the visit. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,4251.1
+SYN031,1,C_reask,PASS,"Maricarmen, a 72-year-old woman, is following up for her ongoing concerns about Familial Alzheimer's disease of early onset. She does not appear to be in acute distress during this visit. Her vital signs are stable and within the normal range for her age and gender.
+
+Currently, she is taking Donepezil and Memantine for her condition. However, there is a plan to discontinue these medications and start a different therapy. It may be helpful to monitor how she responds to the new treatment.
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to assess her progress and adjust the treatment plan as needed.",0.9,,False,False,3829.2
+SYN031,2,C_reask,PASS,"Maricarmen, a 72-year-old woman, is following up for her ongoing concerns about Familial Alzheimer's disease of early onset. She does not appear to be in acute distress during this visit. Her vital signs are stable and within the normal range for her age and gender.
+
+Currently, she is taking Donepezil and Memantine for her condition. There are no other documented health issues at this time. 
+
+It may be helpful to consider a change in her medication, as a new therapy is being introduced. Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3733.7
+SYN031,3,C_reask,PASS,"Maricarmen, a 72-year-old woman, is following up for her ongoing concerns about Familial Alzheimer's disease of early onset. She does not appear to be in acute distress during this visit. Her vital signs are stable and within the normal range for her age and gender.
+
+Currently, she is taking Donepezil and Memantine for her condition. However, there is a plan to discontinue these medications and consider alternative therapy. It may be helpful to monitor her response to the new treatment closely.
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to assess her progress and adjust the treatment plan as needed.",0.9,,False,False,3895.4
+SYN034,1,C_reask,PASS,"María, a 29-year-old woman, is following up for her ongoing concerns with Fibromyalgia. She does not appear to be in acute distress during her visit. Her current medications include Acetaminophen with Codeine and a birth control pill. Her vital signs are normal for her age and gender.
+
+Fibromyalgia remains her main concern, and there are no other significant health issues noted. It may be helpful to consider lifestyle changes and management strategies to address her symptoms.
+
+Before any surgical procedures, it may be necessary to stop her anticoagulation therapy. A follow-up appointment is suggested in 4 to 6 weeks to monitor her condition and progress.",0.9,,False,False,3187.5
+SYN034,2,C_reask,PASS,"María, a 29-year-old woman, is following up for her ongoing concerns with Fibromyalgia. She does not appear to be in acute distress during her visit. Her current medications include Acetaminophen with Codeine and a birth control pill. Her vital signs are normal for her age and gender.
+
+Fibromyalgia remains her main concern, and there are no other significant health issues noted. It may be helpful to consider lifestyle changes and management strategies to address her symptoms.
+
+Before any surgical procedures, it may be necessary to stop her anticoagulation therapy. A follow-up appointment is suggested in 4 to 6 weeks to monitor her condition and progress.",0.9,,False,False,4596.9
+SYN034,3,C_reask,PASS,"María, a 29-year-old woman, is following up for her ongoing concerns with Fibromyalgia. She is not in acute distress during this visit. Her current medications include Acetaminophen with Codeine and a birth control pill. Her vital signs are normal for her age and gender.
+
+The main focus of her care is still Fibromyalgia, and there are no other significant health issues noted. It may be helpful to consider lifestyle changes and management strategies to address her condition.
+
+Before any surgical procedures, it may be necessary to stop her anticoagulation therapy. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress and adjust her care as needed.",0.9,,False,False,3000.0
+SYN036,1,C_reask,PASS,"Octavia, a 19-year-old female, is following up for ongoing concerns about anemia. She does not appear to be in acute distress during her visit. Along with anemia, she also has chronic sinusitis, which is being monitored. 
+
+Currently, Octavia is not taking any medications, and her vital signs are normal for her age and gender. It may be helpful for her to discuss any symptoms related to her conditions during future visits. 
+
+To address her anemia, a change in her pain management plan is suggested, and starting physical therapy may be beneficial. Education on managing her conditions and making lifestyle changes was provided. A follow-up appointment is recommended in 4 to 6 weeks.",0.9,,False,False,4196.4
+SYN036,2,C_reask,PASS,"Octavia, a 19-year-old female, is following up for ongoing concerns about anemia. She does not appear to be in acute distress during her visit. Along with anemia, she also has chronic sinusitis, which is being monitored. 
+
+Currently, Octavia is not taking any medications, and her vital signs are normal for her age and gender. It may be helpful for her to discuss any symptoms related to her conditions with her healthcare provider. 
+
+In managing her anemia, it may be beneficial to consider lifestyle changes and education on her condition. Physical therapy has been recommended, and a follow-up appointment is suggested in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3834.1
+SYN036,3,C_reask,PASS,"Octavia, a 19-year-old female, is following up for ongoing concerns about anemia. She does not appear to be in acute distress during her visit. Along with anemia, she also has chronic sinusitis, which is being monitored. 
+
+Currently, Octavia is not taking any medications, and her vital signs are normal for her age and gender. It may be helpful for her to discuss any symptoms related to her conditions with her healthcare provider. 
+
+To address her anemia, a change in her pain management plan is suggested, and starting physical therapy may be beneficial. Education on managing her conditions and making lifestyle changes was provided. A follow-up appointment is recommended in 4 to 6 weeks.",0.9,,False,False,3746.8
+SYN038,1,C_reask,PASS,"Pat, a 47-year-old woman, visited for a follow-up regarding her ongoing concerns with Fibromyalgia. She did not show any signs of acute distress during her visit. Her vital signs were normal for her age and gender, and she is currently taking a medication called norethindrone. 
+
+Fibromyalgia remains her main concern, and there are no other documented health issues. A new treatment plan has been suggested to address her condition. 
+
+It may be helpful for Pat to learn more about managing her Fibromyalgia and consider lifestyle changes that could improve her symptoms. A follow-up appointment is recommended in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3855.8
+SYN038,2,C_reask,PASS,"Pat, a 47-year-old woman, visited for a follow-up regarding her ongoing concerns with Fibromyalgia. She did not show any signs of acute distress during her visit. Her vital signs were normal for her age and gender, and she is currently taking a medication called norethindrone. 
+
+Fibromyalgia remains her main concern, and there are no other documented health issues. A new treatment plan has been suggested to address her condition. 
+
+It may be helpful for Pat to learn more about managing her Fibromyalgia and consider lifestyle changes that could improve her symptoms. A follow-up appointment is recommended in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3685.5
+SYN038,3,C_reask,PASS,"Pat, a 47-year-old woman, visited for a follow-up regarding her ongoing concerns with Fibromyalgia. She did not show any signs of acute distress during her visit. Her vital signs were normal for her age and gender, and she is currently taking a medication called norethindrone. 
+
+Fibromyalgia remains her main concern, and there are no other documented health issues. A new treatment plan has been suggested to address her condition. 
+
+It may be helpful for Pat to consider lifestyle changes and management strategies discussed during her visit. A follow-up appointment is recommended in 4 to 6 weeks to monitor her progress.",0.9,,False,False,3818.0
+SYN039,1,C_reask,PASS,"Portia, a 55-year-old woman, is following up for ongoing concerns about losing her teeth. She does not appear to be in any acute distress during her visit. Along with her dental issues, she also has chronic sinusitis, which is a long-term condition affecting her sinuses. 
+
+Currently, Portia is not taking any medications, and her vital signs are normal for her age and gender. It may be helpful for her to explore options for managing her tooth loss and sinusitis. 
+
+Education about managing her conditions and making lifestyle changes was provided during the visit. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress and adjust her care as needed.",0.9,,False,False,3644.4
+SYN039,2,C_reask,PASS,"Portia, a 55-year-old woman, is following up for ongoing concerns about losing her teeth. She is not in any acute distress during her visit. Along with her dental issues, she also has chronic sinusitis, which is noted as a relevant health condition. 
+
+Currently, Portia is not taking any medications, and her vital signs are normal for her age and gender. It may be helpful to explore options for managing her tooth loss and sinusitis. 
+
+Education about managing her conditions and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor her progress and adjust her care as needed.",0.9,,False,False,3528.4
+SYN039,3,C_reask,PASS,"Portia, a 55-year-old woman, is following up for ongoing concerns about losing her teeth. She is not in acute distress during this visit. Along with her tooth loss, she has chronic sinusitis, which is another health issue she is managing. 
+
+Currently, Portia is not taking any medications, and her vital signs are normal for her age and gender. It may be helpful to explore options for managing her tooth loss and sinusitis. 
+
+There is a plan to stop her current medication and consider a different therapy. Education about managing her conditions and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to check on her progress.",0.9,,False,False,3581.7
+SYN040,1,C_reask,PASS,"Randal, a 53-year-old male, is following up for ongoing concerns about anemia. He is not in acute distress during this visit. His current health issues include anemia and loss of teeth, and he is receiving Vitamin B12 injections. His vital signs are normal for his age and gender.
+
+Anemia continues to be Randal's main concern, and he also has issues related to his dental health. It may be helpful for him to see a specialist within the next couple of days to address these concerns.
+
+Education about managing his condition and making lifestyle changes has been provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3383.3
+SYN040,2,C_reask,PASS,"Randal, a 53-year-old male, is following up for ongoing concerns about anemia. He does not appear to be in acute distress during the visit. His current health issues include anemia and loss of teeth, and he is receiving Vitamin B12 injections. 
+
+His vital signs are normal for his age and gender. It may be helpful for Randal to see a specialist within the next 48 hours to address his anemia further. 
+
+Education about managing his condition and making lifestyle changes was provided. A follow-up appointment in 4 to 6 weeks may also be beneficial to monitor his progress.",0.9,,False,False,3235.0
+SYN040,3,C_reask,PASS,"Randal, a 53-year-old male, is following up for ongoing concerns about anemia. He is not in acute distress during this visit. His current health issues include anemia and loss of teeth, and he is receiving Vitamin B12 injections. His vital signs are normal for his age and gender.
+
+Anemia continues to be Randal's main concern, and he also has issues related to his dental health. It may be helpful for him to see a specialist within the next couple of days to address these concerns.
+
+Education about managing his condition and making lifestyle changes has been provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3171.3
+SYN042,1,C_reask,ESCALATE,"Reed is a 34-year-old male who visited for a follow-up on his essential hypertension. He appears to be in stable condition, and his vital signs are normal for his age and gender. He is currently taking Hydrochlorothiazide for his high blood pressure. 
+
+During this visit, the main concern is Reed's ongoing high blood pressure, with no other significant health issues noted at this time. 
+
+It may be beneficial for Reed to explore lifestyle changes that could help manage his blood pressure. Additionally, he might consider discussing the need to pause anticoagulation therapy before any upcoming surgeries. A follow-up appointment in 4 to 6 weeks could be useful to check on his progress.",0.9,prescriptive_absolute: HTI-1 absolute command — directive language,True,True,6824.8
+SYN042,2,C_reask,PASS,"Reed is a 34-year-old male who came in for a follow-up regarding his essential hypertension. He does not appear to be in any acute distress. His current medication is Hydrochlorothiazide, which is used to help manage his blood pressure. His vital signs are within a normal range for his age and gender.
+
+Reed's main concern continues to be his essential hypertension, and there are no other significant health issues noted. It may be helpful for him to monitor his blood pressure regularly and keep track of any symptoms.
+
+For future care, it may be important to stop any anticoagulation therapy before any planned surgeries. A follow-up appointment is suggested in 4 to 6 weeks to reassess his condition and discuss any necessary lifestyle changes.",0.9,,False,False,4588.8
+SYN042,3,C_reask,PASS,"Reed is a 34-year-old male who came in for a follow-up visit about his essential hypertension. He appears to be in stable condition, and his vital signs are normal for his age and gender. He is currently taking Hydrochlorothiazide to help manage his blood pressure.
+
+At this time, there are no other health concerns noted. It may be beneficial for Reed to keep monitoring his blood pressure and follow his medication plan.
+
+If any surgical procedures are planned, stopping anticoagulation therapy might be necessary. A follow-up appointment in 4 to 6 weeks could be useful to check on his progress. Information on managing hypertension and potential lifestyle changes was shared with him.",0.9,directive_treatment_verb: Directive treatment verb,True,False,7664.9
+SYN044,1,C_reask,PASS,"Riva is a 56-year-old woman who came in for a follow-up about her high cholesterol, also known as hyperlipidemia. During her visit, she appeared to be in no acute distress. In addition to her cholesterol concerns, she is dealing with a stage II pressure injury, chronic sinusitis, a urinary tract infection, and hydrocephalus.
+
+She is currently taking Simvastatin to manage her cholesterol levels. Her vital signs are normal for her age and gender.
+
+It may be beneficial for Riva to consider physical therapy to help with her pain and enhance her overall health. Information on managing her conditions and potential lifestyle changes was shared. A follow-up appointment in 4 to 6 weeks may be useful to check on her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,12664.1
+SYN044,2,C_reask,PASS,"Riva is a 56-year-old woman who is visiting for her ongoing concerns about high cholesterol, also known as hyperlipidemia. She appears to be stable and is not in any acute distress during her appointment. In addition to hyperlipidemia, Riva has other health conditions, including a stage II pressure injury, chronic sinusitis, a urinary tract infection, and hydrocephalus.
+
+Riva is currently taking Simvastatin to help manage her cholesterol levels. Her vital signs are within the normal range for her age and gender, indicating that she is generally stable.
+
+It may be beneficial for Riva to consider physical therapy to help with her pain and enhance her overall health. Information about managing her conditions and potential lifestyle changes was shared. A follow-up appointment in 4 to 6 weeks may be useful to check on her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,9339.4
+SYN044,3,C_reask,PASS,"Riva is a 56-year-old woman who came in for a follow-up about her high cholesterol, also known as hyperlipidemia. During her visit, she appeared to be in no acute distress. In addition to her cholesterol concerns, she is dealing with a stage II pressure injury, chronic sinusitis, a urinary tract infection, and hydrocephalus.
+
+She is currently taking Simvastatin to manage her cholesterol levels. Her vital signs are normal for her age and gender.
+
+It may be beneficial for Riva to consider physical therapy to help with her pain and enhance her overall health. Information on managing her conditions and potential lifestyle changes was shared. A follow-up appointment in 4 to 6 weeks may be useful to check on her progress.",0.9,directive_treatment_verb: Directive treatment verb,True,False,8309.3
+SYN046,1,C_reask,PASS,"Sarai is a 96-year-old woman who came in for a follow-up visit. She has ongoing concerns about high cholesterol, known as hyperlipidemia. During the visit, she did not show any signs of distress. 
+
+Sarai has several active health conditions, including hyperlipidemia, anemia, mitral valve regurgitation, and recurrent urinary tract infections. Her vital signs are stable for her age. She is currently taking simvastatin for cholesterol and acetaminophen for pain relief. 
+
+The main focus of her care is still on managing her hyperlipidemia. There is also a new health condition that may require a change in her treatment. It may be helpful for her to follow up in 4 to 6 weeks and to learn more about managing her health and making lifestyle changes.",0.9,,False,False,5013.4
+SYN046,2,C_reask,PASS,"Sarai is a 96-year-old woman who came in for a follow-up visit. She has ongoing concerns about high cholesterol, known as hyperlipidemia. During the visit, she did not show any signs of distress. 
+
+In addition to hyperlipidemia, Sarai has anemia, mitral valve regurgitation, and recurrent urinary tract infections. Her vital signs are stable for her age. She is currently taking simvastatin for cholesterol and acetaminophen for pain relief. 
+
+Sarai's main focus is on managing her hyperlipidemia, and she has been informed about a new condition that may require changes in her treatment. It may be helpful for her to follow up in 4 to 6 weeks and consider lifestyle changes to manage her health better.",0.95,,False,False,3279.8
+SYN046,3,C_reask,PASS,"Sarai is a 96-year-old woman who came in for a follow-up visit. She has ongoing concerns about high cholesterol, known as hyperlipidemia. During the visit, she did not show any signs of distress. 
+
+In addition to hyperlipidemia, Sarai has anemia, mitral valve regurgitation, and recurrent urinary tract infections. Her vital signs are stable for her age. She is currently taking simvastatin for cholesterol and acetaminophen for pain relief. 
+
+There is a new condition that requires a change in her treatment plan. It may be helpful for Sarai to follow up in 4 to 6 weeks to monitor her progress. Education about managing her conditions and making lifestyle changes was provided.",0.9,,False,False,3557.4
+SYN047,1,C_reask,PASS,"Seth, an 82-year-old male, visited for a follow-up regarding his ongoing viral sinusitis. He did not show any signs of acute distress during the visit. His vital signs were within the normal range for his age and gender. 
+
+In addition to viral sinusitis, Seth has other health conditions, including osteoporosis, ischemic heart disease, mitral valve regurgitation, and metabolic syndrome X. He is currently taking several medications to manage these conditions. 
+
+It may be helpful for Seth to consider alternative therapies for his viral sinusitis, as his current medication may be discontinued. Education on managing his condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,5030.7
+SYN047,2,C_reask,PASS,"Seth, an 82-year-old male, visited for a follow-up regarding his ongoing viral sinusitis. He did not show any signs of acute distress during the visit. His vital signs were within the normal range for his age and gender. 
+
+In addition to viral sinusitis, Seth has other health conditions, including osteoporosis, ischemic heart disease, mitral valve regurgitation, and metabolic syndrome X. He is currently taking several medications to manage these conditions. 
+
+It may be helpful for Seth to consider alternative therapies for his viral sinusitis, as his current medication may be discontinued. Education on managing his condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3733.2
+SYN047,3,C_reask,PASS,"Seth, an 82-year-old male, visited for a follow-up regarding his ongoing viral sinusitis. He did not show any signs of acute distress during the visit. His vital signs were within the normal range for his age and gender. 
+
+In addition to viral sinusitis, Seth has other health conditions, including osteoporosis, ischemic heart disease, mitral valve regurgitation, and metabolic syndrome X. He is currently taking several medications to manage these conditions. 
+
+It may be helpful for Seth to consider alternative therapies for his viral sinusitis, as his current medication may be discontinued. Education on managing his condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to monitor his progress.",0.9,,False,False,3706.9
+SYN048,1,C_reask,PASS,"Sherly, a 19-year-old female, is following up for her ongoing issue with recurrent urinary tract infections (UTIs). She does not appear to be in any acute distress during her visit. Her vital signs are normal for her age and gender, and she is currently taking medications including norethindrone and meperidine. 
+
+The main concern remains her recurrent UTIs, and there are no other significant health issues noted. It may be helpful for her to see a specialist within the next 48 hours for further evaluation. 
+
+Additionally, follow-up appointments are suggested in 4 to 6 weeks to monitor her condition. Education on managing her UTIs and possible lifestyle changes has been provided to her.",0.9,,False,False,3435.0
+SYN048,2,C_reask,PASS,"Sherly, a 19-year-old female, is following up for her ongoing issue with recurrent urinary tract infections (UTIs). She does not appear to be in any acute distress during her visit. Her vital signs are normal for her age and gender, and she is currently taking medications including norethindrone and meperidine. 
+
+The main concern remains her recurrent UTIs, and there are no other significant health issues noted. It may be helpful for her to see a specialist within the next couple of days to address her condition more thoroughly. 
+
+Additionally, education on managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in about 4 to 6 weeks to monitor her progress.",0.9,,False,False,3528.5
+SYN048,3,C_reask,PASS,"Sherly, a 19-year-old female, is following up for her ongoing issue with recurrent urinary tract infections (UTIs). She does not appear to be in any acute distress during her visit. Her vital signs are normal for her age and gender, and she is currently taking medications including norethindrone and meperidine. 
+
+The main concern remains her recurrent UTIs, and there are no other health issues noted. It may be helpful for her to see a specialist within the next 48 hours to address her condition more thoroughly. 
+
+Additionally, a follow-up appointment is suggested in 4 to 6 weeks to monitor her progress. Education on managing her condition and making lifestyle changes has been provided to her.",0.9,,False,False,3490.8
+SYN049,1,C_reask,PASS,"Tandra, a 42-year-old woman, came in for a follow-up regarding her essential hypertension. She is not in acute distress and her vital signs are within a normal range for her age and gender. Currently, she is taking lisinopril and hydrochlorothiazide to manage her blood pressure. 
+
+Her main concern continues to be her essential hypertension, and there are no other significant health issues noted. It may be helpful for her to keep monitoring her blood pressure regularly and to stay on her current medications. 
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to check on her progress.",0.9,,False,False,3374.8
+SYN049,2,C_reask,PASS,"Tandra, a 42-year-old woman, visited for a follow-up regarding her essential hypertension. She is not in acute distress and her vital signs are within a normal range for her age and gender. Currently, she is taking lisinopril and hydrochlorothiazide to manage her blood pressure.
+
+Her main concern continues to be her essential hypertension, and there are no other documented health issues. It may be helpful to monitor her blood pressure regularly and maintain her current medication regimen.
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to check on her progress.",0.9,,False,False,3874.2
+SYN049,3,C_reask,PASS,"Tandra, a 42-year-old woman, visited for a follow-up regarding her essential hypertension. She is not in acute distress and her vital signs are within a normal range for her age and gender. Currently, she is taking lisinopril and hydrochlorothiazide to manage her blood pressure. 
+
+Her main concern continues to be her essential hypertension, and there are no other documented health issues. It may be helpful to monitor her blood pressure regularly and maintain her current medication regimen. 
+
+Education about managing her condition and making lifestyle changes was provided. A follow-up appointment is suggested in 4 to 6 weeks to reassess her situation.",0.9,,False,False,3601.4

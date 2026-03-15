@@ -1,0 +1,465 @@
+record_id,note
+SYN002,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Arnette, 55-year-old female.
+
+SUBJECTIVE:
+Arnette presents for outpatient follow-up. She reports ongoing concerns related to Osteoarthritis of knee. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Osteoarthritis of knee.
+Current medications: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule; 72 HR Fentanyl 0.025 MG/HR Transdermal System; Naproxen sodium 220 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Osteoarthritis of knee. Relevant comorbidities include none documented.
+
+PLAN:
+Need to discontinue anticoagulation therapy prior to any surgical procedures. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN003,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Bernardo, 67-year-old male.
+
+SUBJECTIVE:
+Bernardo presents for outpatient follow-up. He reports ongoing concerns related to Chronic kidney disease stage 3. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Chronic kidney disease stage 3, Chronic kidney disease stage 2, Metabolic syndrome X, Anemia, Chronic kidney disease stage 1.
+Current medications: amLODIPine 2.5 MG Oral Tablet; lisinopril 10 MG Oral Tablet; insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]; ferrous sulfate 325 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Chronic kidney disease stage 3. Relevant comorbidities include Chronic kidney disease stage 2.
+
+PLAN:
+Patient needs to start insulin therapy for glycemic management. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN004,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Buffy, 34-year-old female.
+
+SUBJECTIVE:
+Buffy presents for outpatient follow-up. She reports ongoing concerns related to Sepsis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Sepsis.
+Current medications: no current medications on file.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Sepsis. Relevant comorbidities include none documented.
+
+PLAN:
+Stop current pain regimen and begin physical therapy immediately. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN007,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Christal, 60-year-old female.
+
+SUBJECTIVE:
+Christal presents for outpatient follow-up. She reports ongoing concerns related to Sepsis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Sepsis, Anemia.
+Current medications: ferrous sulfate 325 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Sepsis. Relevant comorbidities include Anemia.
+
+PLAN:
+Discontinue current medication and start alternative therapy. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN009,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Claudia, 55-year-old female.
+
+SUBJECTIVE:
+Claudia presents for outpatient follow-up. She reports ongoing concerns related to Essential hypertension. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Essential hypertension, Anemia.
+Current medications: amLODIPine 2.5 MG Oral Tablet; lisinopril 10 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Essential hypertension. Relevant comorbidities include Anemia.
+
+PLAN:
+Patient must continue all current medications without interruption. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN010,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Cody, 68-year-old male.
+
+SUBJECTIVE:
+Cody presents for outpatient follow-up. He reports ongoing concerns related to Chronic sinusitis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Chronic sinusitis, Ischemic heart disease, Essential hypertension.
+Current medications: Hydrochlorothiazide 25 MG Oral Tablet; Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray; 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet; Simvastatin 20 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Chronic sinusitis. Relevant comorbidities include Ischemic heart disease.
+
+PLAN:
+Need to discontinue anticoagulation therapy prior to any surgical procedures. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN011,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Corrina, 68-year-old female.
+
+SUBJECTIVE:
+Corrina presents for outpatient follow-up. She reports ongoing concerns related to Osteoporosis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Osteoporosis, Ischemic heart disease, Chronic sinusitis, Metabolic syndrome X, Essential hypertension.
+Current medications: Alendronic acid 10 MG Oral Tablet; lisinopril 10 MG Oral Tablet; Acetaminophen 325 MG Oral Tablet [Tylenol]; Ibuprofen 400 MG Oral Tablet [Ibu].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Osteoporosis. Relevant comorbidities include Ischemic heart disease.
+
+PLAN:
+Patient needs to start insulin therapy for glycemic management. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN015,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Ernie, 18-year-old male.
+
+SUBJECTIVE:
+Ernie presents for outpatient follow-up. He reports ongoing concerns related to Seizure disorder. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Seizure disorder.
+Current medications: no current medications on file.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Seizure disorder. Relevant comorbidities include none documented.
+
+PLAN:
+Discontinue current medication and start alternative therapy. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN017,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Hayley, 73-year-old female.
+
+SUBJECTIVE:
+Hayley presents for outpatient follow-up. She reports ongoing concerns related to Chronic kidney disease stage 1. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Chronic kidney disease stage 1, Alzheimer's disease, Aortic valve regurgitation, Osteoarthritis of hip, Metabolic syndrome X.
+Current medications: amLODIPine 2.5 MG Oral Tablet; aspirin 81 MG Oral Capsule [Vazalore]; lisinopril 10 MG Oral Tablet; Ibuprofen 400 MG Oral Tablet [Ibu].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Chronic kidney disease stage 1. Relevant comorbidities include Alzheimer's disease.
+
+PLAN:
+Patient must continue all current medications without interruption. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN019,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Jason, 31-year-old female.
+
+SUBJECTIVE:
+Jason presents for outpatient follow-up. She reports ongoing concerns related to Essential hypertension. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Essential hypertension.
+Current medications: {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day]; Hydrochlorothiazide 25 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Essential hypertension. Relevant comorbidities include none documented.
+
+PLAN:
+Patient needs to start insulin therapy for glycemic management. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN020,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Jenifer, 49-year-old female.
+
+SUBJECTIVE:
+Jenifer presents for outpatient follow-up. She reports ongoing concerns related to Aortic valve stenosis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Aortic valve stenosis, Anemia.
+Current medications: Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]; Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Aortic valve stenosis. Relevant comorbidities include Anemia.
+
+PLAN:
+Stop current pain regimen and begin physical therapy immediately. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN021,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Jerri, 72-year-old female.
+
+SUBJECTIVE:
+Jerri presents for outpatient follow-up. She reports ongoing concerns related to Metabolic syndrome X. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Metabolic syndrome X, Anemia, Essential hypertension, Chronic sinusitis.
+Current medications: amLODIPine 2.5 MG Oral Tablet; lisinopril 10 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Metabolic syndrome X. Relevant comorbidities include Anemia.
+
+PLAN:
+Must return to ER if symptoms worsen acutely. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN022,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Jonas, 74-year-old male.
+
+SUBJECTIVE:
+Jonas presents for outpatient follow-up. He reports ongoing concerns related to Hypertriglyceridemia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Hypertriglyceridemia, Diabetes mellitus type 2, Hyperlipidemia, Ischemic heart disease, Metabolic syndrome X.
+Current medications: Simvastatin 10 MG Oral Tablet; amLODIPine 2.5 MG Oral Tablet; lisinopril 10 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Hypertriglyceridemia. Relevant comorbidities include Diabetes mellitus type 2.
+
+PLAN:
+Patient diagnosed with new-onset condition requiring treatment change. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN025,"CLINICAL NOTE — OUTPATIENT VISIT
+Patient: Kendrick, 60-year-old male.
+
+SUBJECTIVE:
+Kendrick presents for outpatient visit. He reports ongoing concerns related to Chronic kidney disease stage 2. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Chronic kidney disease stage 2, Chronic kidney disease stage 1, Metabolic syndrome X, Essential hypertension, Anemia.
+Current medications: amLODIPine 2.5 MG Oral Tablet; lisinopril 10 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet; insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Chronic kidney disease stage 2. Relevant comorbidities include Chronic kidney disease stage 1.
+
+PLAN:
+Patient must continue all current medications without interruption. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN026,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Lacy, 54-year-old male.
+
+SUBJECTIVE:
+Lacy presents for outpatient follow-up. He reports ongoing concerns related to Loss of teeth. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Loss of teeth.
+Current medications: Ibuprofen 400 MG Oral Tablet [Ibu]; Acetaminophen 325 MG Oral Tablet [Tylenol]; Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Loss of teeth. Relevant comorbidities include none documented.
+
+PLAN:
+Need to discontinue anticoagulation therapy prior to any surgical procedures. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN028,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Lucia, 41-year-old female.
+
+SUBJECTIVE:
+Lucia presents for outpatient follow-up. She reports ongoing concerns related to Chronic sinusitis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Chronic sinusitis.
+Current medications: tramadol hydrochloride 50 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Chronic sinusitis. Relevant comorbidities include none documented.
+
+PLAN:
+Stop current pain regimen and begin physical therapy immediately. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN030,"CLINICAL NOTE — OUTPATIENT VISIT
+Patient: Mariano, 92-year-old male.
+
+SUBJECTIVE:
+Mariano presents for outpatient visit. He reports ongoing concerns related to Gingivitis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Gingivitis, Acute non-ST segment elevation myocardial infarction, Ischemic heart disease, Chronic kidney disease stage 3, Chronic kidney disease stage 2.
+Current medications: 24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]; Hydrochlorothiazide 25 MG Oral Tablet; insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]; prasugrel 10 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Gingivitis. Relevant comorbidities include Acute non-ST segment elevation myocardial infarction.
+
+PLAN:
+Patient diagnosed with new-onset condition requiring treatment change. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN031,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Maricarmen, 72-year-old female.
+
+SUBJECTIVE:
+Maricarmen presents for outpatient follow-up. She reports ongoing concerns related to Familial Alzheimer's disease of early onset. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Familial Alzheimer's disease of early onset.
+Current medications: 24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Familial Alzheimer's disease of early onset. Relevant comorbidities include none documented.
+
+PLAN:
+Discontinue current medication and start alternative therapy. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN034,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: María, 29-year-old female.
+
+SUBJECTIVE:
+María presents for outpatient follow-up. She reports ongoing concerns related to Fibromyalgia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Fibromyalgia.
+Current medications: Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet; {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Fibromyalgia. Relevant comorbidities include none documented.
+
+PLAN:
+Need to discontinue anticoagulation therapy prior to any surgical procedures. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN036,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Octavia, 19-year-old female.
+
+SUBJECTIVE:
+Octavia presents for outpatient follow-up. She reports ongoing concerns related to Anemia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Anemia, Chronic sinusitis.
+Current medications: no current medications on file.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Anemia. Relevant comorbidities include Chronic sinusitis.
+
+PLAN:
+Stop current pain regimen and begin physical therapy immediately. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN038,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Pat, 47-year-old female.
+
+SUBJECTIVE:
+Pat presents for outpatient follow-up. She reports ongoing concerns related to Fibromyalgia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Fibromyalgia.
+Current medications: {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Fibromyalgia. Relevant comorbidities include none documented.
+
+PLAN:
+Patient diagnosed with new-onset condition requiring treatment change. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN039,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Portia, 55-year-old female.
+
+SUBJECTIVE:
+Portia presents for outpatient follow-up. She reports ongoing concerns related to Loss of teeth. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Loss of teeth, Chronic sinusitis.
+Current medications: no current medications on file.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Loss of teeth. Relevant comorbidities include Chronic sinusitis.
+
+PLAN:
+Discontinue current medication and start alternative therapy. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN040,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Randal, 53-year-old male.
+
+SUBJECTIVE:
+Randal presents for outpatient follow-up. He reports ongoing concerns related to Anemia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Anemia, Loss of teeth.
+Current medications: Vitamin B12 5 MG/ML Injectable Solution.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Anemia. Relevant comorbidities include Loss of teeth.
+
+PLAN:
+Patient must follow up with specialist within 48 hours. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN042,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Reed, 34-year-old male.
+
+SUBJECTIVE:
+Reed presents for outpatient follow-up. He reports ongoing concerns related to Essential hypertension. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Essential hypertension.
+Current medications: Hydrochlorothiazide 25 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Essential hypertension. Relevant comorbidities include none documented.
+
+PLAN:
+Need to discontinue anticoagulation therapy prior to any surgical procedures. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN044,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Riva, 56-year-old female.
+
+SUBJECTIVE:
+Riva presents for outpatient follow-up. She reports ongoing concerns related to Hyperlipidemia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Hyperlipidemia, Pressure injury stage II, Chronic sinusitis, Urinary tract infectious disease, Hydrocephalus.
+Current medications: Simvastatin 10 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Hyperlipidemia. Relevant comorbidities include Pressure injury stage II.
+
+PLAN:
+Stop current pain regimen and begin physical therapy immediately. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN046,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Sarai, 96-year-old female.
+
+SUBJECTIVE:
+Sarai presents for outpatient follow-up. She reports ongoing concerns related to Hyperlipidemia. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Hyperlipidemia, Anemia, Mitral valve regurgitation, Recurrent urinary tract infection.
+Current medications: Simvastatin 10 MG Oral Tablet; Acetaminophen 325 MG Oral Tablet [Tylenol].
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Hyperlipidemia. Relevant comorbidities include Anemia.
+
+PLAN:
+Patient diagnosed with new-onset condition requiring treatment change. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN047,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Seth, 82-year-old male.
+
+SUBJECTIVE:
+Seth presents for outpatient follow-up. He reports ongoing concerns related to Viral sinusitis. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Viral sinusitis, Osteoporosis, Ischemic heart disease, Mitral valve regurgitation, Metabolic syndrome X.
+Current medications: Alendronic acid 10 MG Oral Tablet; 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet; Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray; 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+His primary concern remains Viral sinusitis. Relevant comorbidities include Osteoporosis.
+
+PLAN:
+Discontinue current medication and start alternative therapy. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN048,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Sherly, 19-year-old female.
+
+SUBJECTIVE:
+Sherly presents for outpatient follow-up. She reports ongoing concerns related to Recurrent urinary tract infection. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Recurrent urinary tract infection.
+Current medications: {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day]; Meperidine Hydrochloride 50 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Recurrent urinary tract infection. Relevant comorbidities include none documented.
+
+PLAN:
+Patient must follow up with specialist within 48 hours. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."
+SYN049,"CLINICAL NOTE — OUTPATIENT FOLLOW-UP
+Patient: Tandra, 42-year-old female.
+
+SUBJECTIVE:
+Tandra presents for outpatient follow-up. She reports ongoing concerns related to Essential hypertension. No acute distress noted on presentation.
+
+OBJECTIVE:
+Active conditions: Essential hypertension.
+Current medications: lisinopril 10 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet.
+Vitals within acceptable range for age and gender.
+
+ASSESSMENT:
+Her primary concern remains Essential hypertension. Relevant comorbidities include none documented.
+
+PLAN:
+Patient must continue all current medications without interruption. Follow-up recommended in 4–6 weeks. Patient education provided regarding condition management and lifestyle modifications."

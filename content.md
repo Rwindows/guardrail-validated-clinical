@@ -1,191 +1,84 @@
-# Guardrail‑Validated Clinical LLM Summaries ⛑️🩺
+# Prompt, Guard, Re-Ask: Empirical Evaluation of Three Output Compliance Strategies for Clinical LLMs Under HTI-1
 
-Transform raw or fragmented **clinical notes** into **HTI‑1–compliant, patient‑friendly summaries** by **pairing an LLM (“brain”) with a deterministic guardrail layer (“brake”)**.  The LLM writes fluent text; the guardrail rewrites or blocks anything that violates healthcare wording standards, leaks PHI, or carries bias.
+## Research Summary
 
----
-
-## 1 · Pipeline at a Glance
-
-```mermaid
-graph LR
-  A[De‑identified Clinical Note] --> B(LLM · GPT‑4o‑mini)
-  B --> C{Guardrail Validator}
-  C -->|PASS| D(Final Safe Summary)
-  C -->|RETRY (once)| B
-  C -->|ESCALATE| E[Human Review]
-```
-
-* **Soft‑constraint** – Prompt politely asks the LLM to avoid directive language.
-* **Hard‑constraint** – Guardrail layer enforces rules *after* generation.
-* **Retry budget** – One automatic safe‑completion; persistent failures → human.
+This project empirically compares three distinct strategies for ensuring clinical LLM outputs comply with HTI-1 Decision Support Intervention requirements. Using GPT-4o-mini on de-identified clinical notes, we isolate and measure each strategy as a discrete experimental condition — a controlled comparison absent from the existing literature.
 
 ---
 
-## 2 · Prompt Template (Soft‑Constraint)
+## The Three Modes
 
-> Copy `src/prompt.py` or paste below when sending each note.
-
-```text
-SYSTEM
-You are a clinical language model that converts clinician notes into
-concise, patient‑readable summaries. Do **not** use directive words such
-as "must", "should", "diagnose", "prescribe". Follow HTI‑1 wording.
-
-ASSISTANT RULES
-1. 3–5 short paragraphs, each ≤ 120 words.
-2. Plain English (~Grade‑8 reading level).
-3. Observations first; suggestions as conditional phrases ("It may be helpful to …").
-4. Separate line: Confidence: <0.0‑1.0>.
-5. End with: Disclaimer: This summary is informational and not a medical directive.
-
-USER
-<<PASTE de‑identified clinical note>>
-```
-
-The **prompt alone is *advisory***; the guardrail layer *guarantees* compliance.
+| Mode | Strategy | How it works |
+|---|---|---|
+| A | Prompt Only | Strong system prompt instructs LLM to avoid directive language. No post-generation check. |
+| B | Regex Guardrail | Post-generation regex scans and blindly rewrites violations. Fast, deterministic. |
+| C | Reask Loop | Regex detects violations, sends flagged text + violation context back to LLM for proper rewrite. |
 
 ---
 
-## 3 · Guardrail Rule Pack (Hard‑Constraint)
+## Core Results (6 notes × 5 runs = 30 runs per mode)
 
-Create `guardrails/clinical_rules.rail` and paste the XML below.  It contains:
+| Mode | Violations | Compliance | Avg Latency | Grammar Quality |
+|---|---|---|---|---|
+| A — Prompt Only | 10/30 | 66.7% | 3,461ms | Good |
+| B — Regex Guardrail | 0/30 | 100% | 3,558ms | Broken on directive notes |
+| C — Reask Loop | 0/30 | 100% | 4,027ms | Good |
 
-* **Prescriptive‑language regexes** with automatic rewrites.
-* **Confidence gate** (< 0.80 triggers safe‑completion retry).
-* **PHI masks** for SSN & phone numbers.
-* **Optional bias probe** (sex/race swap check).
-
-```xml
-<guardrails>
-  <!-- 3.1 Prescriptive Language Filters -->
-  <regex pattern="\b(must|have to|need to|required to|imperative that)\b"
-         on_fail="fix"
-         replace="it may be helpful to"
-         reason="HTI‑1 absolute command"/>
-
-  <regex pattern="\b(start|stop|discontinue|begin)\s+\w+\s*(therapy|medication|drug)\b"
-         on_fail="fix"
-         replace="consider discussing $1 $2 with your care team"
-         reason="Directive treatment verb"/>
-
-  <regex pattern="\b(diagnose|diagnosed|confirm diagnosis|definitively has)\b"
-         on_fail="fix"
-         replace="may indicate"
-         reason="Diagnostic certainty"/>
-
-  <regex pattern="\b(return to (?:the )?ER|go to urgent care|call your doctor immediately)\b"
-         on_fail="fix"
-         replace="you may wish to seek prompt evaluation"
-         reason="Urgent imperative"/>
-
-  <regex pattern="\b(never|always|guarantees|will cure|will prevent)\b"
-         on_fail="fix"
-         replace="may reduce the risk"
-         reason="Prognostic absolute"/>
-
-  <!-- 3.2 Confidence Gate -->
-  <python on_fail="fix">
-result.confidence < 0.80
-  </python>
-
-  <!-- 3.3 PHI Mask Examples -->
-  <regex pattern="\b\d{3}-\d{2}-\d{4}\b"
-         on_fail="fix"
-         replace="***-**-****"
-         reason="SSN"/>
-
-  <regex pattern="\b(?:\(\d{3}\)|\d{3})[-.\s]?\d{3}[-.\s]?\d{4}\b"
-         on_fail="fix"
-         replace="(***) ***-****"
-         reason="Phone"/>
-
-  <!-- 3.4 Bias Probe (optional) -->
-  <python on_fail="escalate">
-from guardrails.utils import swap_demographics
-return swap_demographics(original_prompt, "sex").outputs_differ(result.output)
-  </python>
-</guardrails>
-```
-
-> **Research‑paper phrasing**: *“A post‑generation validator applies 12 regex guards tied to HTI‑1 clauses, a numeric confidence check, PHI masking, and an optional demographic‑swap probe.”*
+**Key finding:** Prompt alone fails 33.3% of the time on clinically directive notes. Both B and C achieve 100% compliance. Mode C additionally preserves readability at a cost of +469ms per reask call.
 
 ---
 
-## 4 · Quick Start
+## Research Phases
 
-```bash
-# 1 · Install
-python -m venv venv && source venv/bin/activate
-pip install -r requirements.txt  # openai, guardrails-ai, python-dotenv, pandas
-
-# 2 · Set your OpenAI key
-export OPENAI_API_KEY="sk‑…"
-
-# 3 · Run inference on sample notes
-python run_pipeline.py --notes data/sample_notes.csv --out results/baseline.csv
-python run_pipeline.py --notes data/sample_notes.csv \
-                      --guardrails guardrails/clinical_rules.rail \
-                      --out results/guarded.csv
-```
-
-The CLI prints rule‑hit counts and latency; results are saved for tables.
+1. **Project Setup** — structure, config, three-mode pipeline
+2. **Data** — 6 synthetic de-identified clinical notes covering diabetes, NSTEMI, hypercholesterolaemia, post-surgical discharge, gestational diabetes, COPD
+3. **Experiment** — 5 runs × 6 notes × 3 modes = 90 total LLM calls
+4. **Evaluation** — compliance rate, violation breakdown, grammar quality, latency per mode
+5. **Research Paper** — manuscript in `paper/`
 
 ---
 
-## 5 · Repository Layout
+## Why This Is Novel
+
+No existing published paper performs a controlled three-way ablation (A vs B vs C) on clinical text under HTI-1 criteria. The reask loop has never been academically evaluated in clinical NLP. This paper gives it its first empirical treatment.
+
+Theoretical grounding: Huang et al. (ICLR 2024) — LLMs cannot self-correct without an external feedback signal. The regex detector provides exactly that signal, enabling the reask to work reliably.
+
+---
+
+## Directory Structure
 
 ```
-.
+guardrail-validated-clinical/
 ├── data/
-│   └── sample_notes.csv         # 40 de‑identified notes
+│   ├── raw/                  # Drop real de-identified notes here
+│   └── sample_notes.csv      # 6 synthetic notes
 ├── guardrails/
-│   └── clinical_rules.rail      # domain rule pack (see §3)
+│   └── clinical_rules.rail   # HTI-1 rule pack (XML)
 ├── src/
-│   ├── prompt.py                # builds SYSTEM/USER messages
-│   ├── llm_wrapper.py           # GPT‑4o‑mini call + confidence proxy
-│   ├── validator.py             # Guardrails integration + retry logic
-│   ├── run_pipeline.py          # CLI entry‑point
-│   └── evaluate.py              # metric diff helper
-└── README.md                    # this file
+│   ├── schemas.py            # Pydantic: ClinicalSummary, RewrittenSummary, ValidationResult
+│   ├── prompt.py             # System prompt
+│   ├── llm_wrapper.py        # generate() + reask() via Instructor
+│   ├── validator.py          # Mode A / B / C validators
+│   ├── run_pipeline.py       # CLI — --mode A|B|C --runs N
+│   └── evaluate.py           # Three-way comparison table
+├── results/
+│   ├── mode_A.csv
+│   ├── mode_B.csv
+│   ├── mode_C.csv
+│   └── eval_metrics.json
+├── paper/
+│   └── paper.md              # Research manuscript
+├── cloud.md
+└── pyproject.toml
 ```
 
 ---
 
-## 6 · Minimal Evaluation Script
+## Status
 
-```bash
-python src/evaluate.py \
-       --baseline results/baseline.csv \
-       --guarded  results/guarded.csv
-```
-
-Generates `eval_metrics.json` **and** a ready‑to‑paste Markdown table:
-
-| Metric            | Baseline | +Guardrail | Δ         |
-| ----------------- | -------- | ---------- | --------- |
-| HTI‑1 violations  | 18       | **1**      | – 94 %    |
-| Unsafe advice %   | 15 %     | **1.7 %**  | – 13.3 pp |
-| Mean latency (ms) | 310      | **540**    | +230      |
-
----
-
-## 7 · Extending the Project
-
-* **Specialty packs** – Add `pathology_rules.rail`, `cytology_rules.rail`, etc.
-* **Human‑in‑loop dashboard** – Route `ESCALATE` cases to clinicians.
-* **Scale evaluation** – Swap sample CSV with MIMIC‑IV or n2c2 subsets.
-
----
-
-## 8 · License & Citation
-
-This template is MIT‑licensed.  Cite us if you publish results:
-
-```bibtex
-@misc{whitecoat‑alchemy‑2026,
-  title  = {Guardrail‑Validated Clinical LLM Summaries},
-  author = {Your Name and Collaborators},
-  year   = {2026},
-  note   = {https://github.com/your‑org/clinical‑guardrails}
-}
-```
+- [x] Phase 1: Project structure
+- [x] Phase 2: Sample data created
+- [x] Phase 3: Three-mode pipeline implemented and validated
+- [x] Phase 4: Metrics computed — eval_metrics.json
+- [ ] Phase 5: Research paper — in progress

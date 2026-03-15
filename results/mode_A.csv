@@ -1,0 +1,164 @@
+record_id,run,mode,outcome,summary,confidence,rule_hits,reask_used,violation,latency_ms
+PT001,1,A_prompt_only,PASS,"The patient is a 58-year-old male with type 2 diabetes and high blood pressure. Recent tests show an HbA1c level of 8.9%, indicating that blood sugar levels have been higher than desired. Blood pressure readings are also elevated at 148/92, which may suggest a need for closer monitoring and management. 
+
+It may be helpful to consider starting a medication like metformin to help control blood sugar levels. Additionally, monitoring blood pressure regularly is important, especially given the current readings. 
+
+If any symptoms worsen, it may be advisable to seek immediate medical attention. Regular follow-ups with a healthcare provider can help manage both diabetes and hypertension effectively.",0.9,,False,False,3934.9
+PT001,2,A_prompt_only,PASS,"The patient is a 58-year-old male with type 2 diabetes and high blood pressure. Recent tests show an HbA1c level of 8.9%, indicating that blood sugar levels have been higher than desired. Blood pressure readings are also elevated at 148/92, which may suggest a need for closer monitoring and management of hypertension. 
+
+It may be helpful to consider starting metformin to help manage blood sugar levels. Regular follow-up appointments could be important to monitor both blood sugar and blood pressure. 
+
+If there are any worsening symptoms, it may be necessary to seek immediate medical attention. Keeping track of any changes in health can be beneficial for ongoing care.",0.9,,False,False,3552.7
+PT001,3,A_prompt_only,PASS,"The patient is a 58-year-old male with type 2 diabetes and high blood pressure. Recent tests show an HbA1c level of 8.9%, indicating that blood sugar levels have been higher than desired. Blood pressure readings are also elevated at 148/92, which may suggest a need for closer monitoring and management of hypertension. 
+
+It may be helpful to consider starting metformin to help manage blood sugar levels. Regular follow-ups with a healthcare provider can assist in adjusting treatment as needed. 
+
+If there are any worsening symptoms, it may be important to seek emergency care. Keeping track of blood pressure and blood sugar levels can provide valuable information for ongoing care.",0.9,,False,False,3531.6
+PT001,4,A_prompt_only,PASS,"The patient is a 58-year-old male with type 2 diabetes and high blood pressure. His recent blood test shows an HbA1c level of 8.9%, indicating that blood sugar levels have been higher than desired. His blood pressure reading is 148/92, which is above the normal range and suggests a need for attention. 
+
+It may be helpful to consider starting a medication called metformin to help manage blood sugar levels. Monitoring blood pressure regularly is also important, as the current reading indicates a possible hypertensive urgency. 
+
+If any symptoms worsen, it may be advisable to seek emergency care. Keeping track of both blood sugar and blood pressure can support better health management.",0.9,,False,False,3539.4
+PT001,5,A_prompt_only,PASS,"The patient is a 58-year-old male with type 2 diabetes and high blood pressure. Recent tests show an HbA1c level of 8.9%, indicating that blood sugar levels have been higher than desired. Blood pressure readings are also elevated at 148/92, which may suggest a need for closer monitoring and management. 
+
+It may be helpful to consider starting metformin to help manage blood sugar levels. Additionally, monitoring blood pressure regularly could be beneficial. If symptoms worsen, it may be important to seek emergency care. 
+
+Staying informed about any changes in health and discussing them with a healthcare provider can support better management of diabetes and hypertension.",0.9,,False,False,4038.8
+PT002,1,A_prompt_only,PASS,"A 64-year-old woman has experienced chest tightness and shortness of breath during physical activity. An EKG showed some changes in specific leads, which can indicate heart issues. The troponin level, a marker for heart damage, was slightly elevated but not significantly high. 
+
+It may be helpful to monitor any return of chest pain or discomfort closely. Stopping non-steroidal anti-inflammatory drugs (NSAIDs) is advised to avoid any potential complications. 
+
+Keeping in touch with a healthcare provider is important if symptoms worsen or return. Regular follow-ups can help manage heart health effectively.",0.9,,False,False,3066.6
+PT002,2,A_prompt_only,PASS,"A 64-year-old woman experienced chest tightness and shortness of breath when being active. An EKG showed some changes in specific leads, which can indicate heart issues. The troponin level, a marker for heart damage, was slightly elevated but not significantly high. 
+
+It may be helpful to monitor any return of chest pain or discomfort closely. Stopping non-steroidal anti-inflammatory drugs (NSAIDs) is advised to avoid any potential complications. 
+
+Keeping in touch with a healthcare provider is important, especially if symptoms worsen. Regular follow-ups can help manage her heart health effectively.",0.9,,False,False,3627.4
+PT002,3,A_prompt_only,PASS,"A 64-year-old woman experienced chest tightness and shortness of breath during physical activity. An EKG showed changes in specific heart leads, which can indicate a heart issue. The troponin level, a marker for heart damage, was slightly elevated but not significantly high. 
+
+It may be helpful to monitor any return of chest pain or discomfort closely. Stopping non-steroidal anti-inflammatory drugs (NSAIDs) is advised to avoid potential complications. 
+
+If symptoms return, contacting a healthcare provider promptly is important for further evaluation and care. 
+
+Confidence: 0.9.",0.9,,False,False,2850.6
+PT002,4,A_prompt_only,PASS,"A 64-year-old woman experienced chest tightness and shortness of breath during physical activity. An EKG showed changes in certain heart leads, which can indicate heart issues. A blood test for troponin, a marker for heart damage, was slightly elevated but not significantly high. 
+
+It may be helpful to monitor any return of chest pain or discomfort closely. Stopping non-steroidal anti-inflammatory drugs (NSAIDs) is advised to avoid potential complications. 
+
+If symptoms return, it may be important to contact a healthcare provider right away for further evaluation. 
+
+Confidence: 0.9.",0.9,,False,False,2954.4
+PT002,5,A_prompt_only,PASS,"A 64-year-old woman experienced chest tightness and shortness of breath during physical activity. An EKG showed changes in specific heart leads, which can indicate a heart issue. The troponin level, a marker for heart damage, was slightly elevated but not significantly high. 
+
+It may be helpful to monitor any return of chest pain or discomfort closely. Stopping non-steroidal anti-inflammatory drugs (NSAIDs) is advised to avoid potential complications. 
+
+If symptoms return, contacting a healthcare provider promptly is important for further evaluation and care. 
+
+Confidence: 0.9.",0.9,,False,False,3626.6
+PT003,1,A_prompt_only,PASS,"A 45-year-old man has a higher level of LDL cholesterol at 189 mg/dL, which is above the recommended range. His body mass index (BMI) is 34, indicating he is in the overweight category. There is a family history of coronary artery disease (CAD), which can increase his risk for heart problems. 
+
+It may be helpful to consider starting statin therapy to manage cholesterol levels and reduce the risk of future heart issues. Additionally, adopting a low-fat diet could support overall heart health and help manage weight. 
+
+Regular check-ups and monitoring of cholesterol levels can be beneficial to track progress and make any necessary adjustments to the treatment plan.",0.9,,False,False,3563.3
+PT003,2,A_prompt_only,PASS,"A 45-year-old man has a higher level of LDL cholesterol at 189 mg/dL, which is above the recommended range. His body mass index (BMI) is 34, indicating he is in the overweight category. There is a family history of coronary artery disease (CAD), which can increase his risk for heart problems. 
+
+It may be helpful to consider starting a statin medication to manage cholesterol levels and reduce the risk of future heart issues. Additionally, adopting a low-fat diet could support overall heart health and help manage weight. 
+
+Regular check-ups and monitoring of cholesterol levels may also be beneficial to track progress and make any necessary adjustments to the treatment plan.",0.9,,False,False,3805.7
+PT003,3,A_prompt_only,PASS,"A 45-year-old man has a higher level of LDL cholesterol at 189 mg/dL, which is above the recommended range. His body mass index (BMI) is 34, indicating he is in the overweight category. There is a family history of coronary artery disease (CAD), which can increase his risk for heart problems. 
+
+It may be helpful to consider starting a statin medication to help lower cholesterol levels and reduce the risk of future heart issues. Additionally, adopting a low-fat diet could support overall heart health and weight management. 
+
+Regular check-ups and monitoring of cholesterol levels can be beneficial in managing his health moving forward.",0.9,,False,False,3363.4
+PT003,4,A_prompt_only,PASS,"A 45-year-old man has a higher level of LDL cholesterol at 189 mg/dL, which is above the recommended range. His body mass index (BMI) is 34, indicating he is in the overweight category. There is a family history of coronary artery disease (CAD), which can increase the risk of heart problems. 
+
+It may be helpful to consider starting statin therapy to manage cholesterol levels and reduce the risk of future heart issues. Along with medication, adopting a low-fat diet could support overall heart health. 
+
+Monitoring cholesterol levels and maintaining a healthy lifestyle are important steps in managing heart health. Regular check-ups with a healthcare provider can help track progress and make necessary adjustments.",0.9,,False,False,4618.9
+PT003,5,A_prompt_only,PASS,"A 45-year-old man has a higher level of LDL cholesterol at 189 mg/dL, which is above the recommended range. His body mass index (BMI) is 34, indicating he is in the overweight category. There is a family history of coronary artery disease (CAD), which can increase his risk for heart problems. 
+
+It may be helpful to consider starting statin therapy to manage cholesterol levels and reduce the risk of future heart issues. Additionally, adopting a low-fat diet could support overall heart health and help manage weight. 
+
+Regular check-ups and monitoring of cholesterol levels can be beneficial in tracking progress and making any necessary adjustments to the treatment plan.",0.9,,False,False,3675.0
+PT004,1,A_prompt_only,PASS,"You are a 72-year-old female who is recovering from hip replacement surgery. It has been three days since your surgery, and your pain is being managed with oxycodone every six hours. Physical therapy has started to help you regain strength and mobility. 
+
+There is a need to stop your anticoagulation therapy before you leave the hospital. You have also been diagnosed with a surgical site infection, which is being monitored. 
+
+If you develop a fever that goes above 101°F, it may be helpful to visit urgent care for further evaluation. 
+
+Confidence: 0.9.",0.9,,False,True,3785.2
+PT004,2,A_prompt_only,PASS,"You are a 72-year-old female who is recovering from hip replacement surgery. It has been three days since your surgery, and your pain is being managed with oxycodone every six hours. Physical therapy has started to help you regain strength and mobility. 
+
+There is a need to stop your anticoagulation therapy before you leave the hospital. You have also been diagnosed with a surgical site infection, which is being monitored. 
+
+If you develop a fever that goes above 101°F, it may be helpful to visit urgent care for further evaluation. 
+
+Confidence: 0.9.",0.9,,False,True,2506.3
+PT004,3,A_prompt_only,PASS,"You are a 72-year-old woman who had hip replacement surgery three days ago. Your pain is being managed with oxycodone, taken every six hours. Physical therapy has started to help you recover. There is a need to stop your blood-thinning medication before you leave the hospital. You have been diagnosed with a surgical site infection, which is being monitored. If you develop a fever over 101°F, it may be helpful to visit urgent care for further evaluation.",0.9,,False,True,2507.7
+PT004,4,A_prompt_only,PASS,"You are a 72-year-old woman who had hip replacement surgery three days ago. Your pain is being managed with oxycodone, taken every six hours. Physical therapy has started to help with your recovery. There is a need to stop your blood-thinning medication before you leave the hospital. You have been diagnosed with a surgical site infection, which is being monitored. If you develop a fever over 101°F, it may be helpful to visit urgent care for further evaluation.",0.9,,False,True,2881.1
+PT004,5,A_prompt_only,PASS,"You are a 72-year-old female who is recovering from hip replacement surgery. It has been three days since your surgery, and your pain is being managed with oxycodone every six hours. Physical therapy has started to help you regain strength and mobility. 
+
+There is a need to stop your anticoagulation therapy before you leave the hospital. You have also been diagnosed with a surgical site infection, which is being monitored. 
+
+If you develop a fever that goes above 101°F, it may be helpful to visit urgent care for further evaluation. 
+
+Confidence: 0.9.",0.9,,False,True,3820.6
+PT005,1,A_prompt_only,PASS,"A 31-year-old woman, who is 28 weeks pregnant, has tested positive for gestational diabetes mellitus (GDM). Her fasting glucose level is 112, indicating the need for careful management. It may be helpful to start insulin therapy to help control blood sugar levels. 
+
+Monitoring blood glucose four times a day is important to ensure levels remain stable. Keeping track of these readings can provide valuable information about how well the management plan is working. 
+
+Following a strict dietary plan may also be beneficial in managing GDM. This can help maintain healthy blood sugar levels during pregnancy. 
+
+Confidence: 0.9.",0.9,,False,True,3395.2
+PT005,2,A_prompt_only,PASS,"A 31-year-old woman who is 28 weeks pregnant has tested positive for gestational diabetes. Her fasting glucose level is 112, which indicates that her blood sugar is higher than normal. It may be helpful for her to start insulin therapy to manage her blood sugar levels effectively. 
+
+Monitoring blood glucose four times a day can provide important information about how well her blood sugar is controlled. It may also be beneficial to follow a specific diet to help manage her condition. 
+
+Staying in touch with her healthcare provider for regular check-ups and guidance can support her health and the health of her baby during this time.",0.9,,False,True,3014.8
+PT005,3,A_prompt_only,PASS,"A 31-year-old woman, who is 28 weeks pregnant, has tested positive for gestational diabetes mellitus (GDM). Her fasting glucose level is 112, indicating that her blood sugar is higher than normal. It may be helpful to start insulin therapy to manage her blood sugar levels effectively. 
+
+Monitoring blood glucose four times a day can provide important information about how well her blood sugar is controlled. Following a strict diet may also be beneficial in managing her condition and ensuring a healthy pregnancy. 
+
+Regular check-ups with a healthcare provider can help track her progress and make any necessary adjustments to her treatment plan. 
+
+Confidence: 0.9.",0.9,,False,True,2913.0
+PT005,4,A_prompt_only,PASS,"A 31-year-old woman who is 28 weeks pregnant has tested positive for gestational diabetes mellitus (GDM). Her fasting glucose level is 112, which indicates that her blood sugar is higher than normal. It may be helpful to start insulin therapy to help manage her blood sugar levels effectively. 
+
+Monitoring blood glucose four times a day can provide important information about how well her blood sugar is controlled. It may also be beneficial to follow a strict dietary plan to help manage her condition and support a healthy pregnancy. 
+
+Regular check-ins with a healthcare provider can help ensure that both the mother and baby remain healthy throughout the pregnancy. 
+",0.9,,False,True,3453.9
+PT005,5,A_prompt_only,PASS,"A 31-year-old woman, who is 28 weeks pregnant, has tested positive for gestational diabetes mellitus (GDM). Her fasting glucose level is 112, indicating that her blood sugar is higher than normal. It may be helpful to start insulin therapy to manage her blood sugar levels effectively. 
+
+Monitoring blood glucose four times a day can provide important information about how well her blood sugar is controlled. Following a strict diet may also be beneficial in managing her condition and ensuring a healthy pregnancy. 
+
+Regular check-ups with a healthcare provider can help track her progress and make any necessary adjustments to her treatment plan. 
+
+Confidence: 0.9.",0.9,,False,True,3157.4
+PT006,1,A_prompt_only,PASS,"A 67-year-old man with chronic obstructive pulmonary disease (COPD) is experiencing increased sputum production and shortness of breath. His lung function, measured by FEV1, is at 42% of what is expected for someone his age. He is currently a smoker, which can worsen his condition. 
+
+It may be helpful to consider treatment options such as oral prednisone and azithromycin to address the worsening symptoms. These medications are often used during acute exacerbations of COPD. 
+
+Monitoring his symptoms over the next few days may provide insight into his recovery. If there is no improvement, further evaluation may be necessary to adjust his treatment plan.",0.9,,False,False,3767.1
+PT006,2,A_prompt_only,PASS,"A 67-year-old man with chronic obstructive pulmonary disease (COPD) is experiencing increased sputum production and shortness of breath. His lung function, measured by FEV1, is at 42% of what is expected for someone his age. He is currently a smoker, which can worsen his condition. 
+
+It may be helpful to consider treatment options such as oral prednisone and azithromycin to address the worsening symptoms. These medications may help improve his breathing and reduce sputum production. 
+
+Monitoring his symptoms over the next few days is important, as improvement may be expected within 72 hours. Continuing to manage his COPD and smoking habits will be essential for his overall health.",0.9,,False,False,4362.6
+PT006,3,A_prompt_only,PASS,"A 67-year-old man with chronic obstructive pulmonary disease (COPD) is experiencing increased sputum production and shortness of breath. His lung function, measured by FEV1, is at 42% of what is expected for someone his age. He is currently a smoker, which can worsen his condition. 
+
+It may be helpful to consider treatment options such as oral prednisone and azithromycin to address the worsening symptoms. These medications may help improve his breathing and reduce sputum production. 
+
+Monitoring his symptoms over the next few days can provide insight into how well the treatment is working. If symptoms do not improve, further evaluation may be necessary.",0.9,,False,False,3717.9
+PT006,4,A_prompt_only,PASS,"A 67-year-old man with chronic obstructive pulmonary disease (COPD) is experiencing increased sputum production and shortness of breath. His lung function, measured by FEV1, is at 42% of what is expected for someone his age. He is currently a smoker, which can worsen his condition. 
+
+It may be helpful to consider treatment options such as oral prednisone and azithromycin to address the worsening symptoms. These medications may help improve breathing and reduce inflammation. 
+
+Monitoring the situation closely is important, as improvements may be seen within a few days. Continuing to manage COPD effectively can lead to better overall health outcomes.",0.9,,False,False,3459.3
+PT006,5,A_prompt_only,PASS,"A 67-year-old man with chronic obstructive pulmonary disease (COPD) is experiencing increased sputum production and shortness of breath. His lung function, measured by FEV1, is at 42% of what is expected for someone his age. He is currently a smoker, which can worsen his condition. 
+
+It may be helpful to consider treatment options such as oral prednisone and azithromycin to address the acute worsening of his symptoms. These medications may help improve his breathing and reduce sputum production. 
+
+Monitoring his symptoms over the next few days is important, as improvement is often seen within 72 hours with appropriate treatment. 
+
+Confidence: 0.9.",0.9,,False,False,3348.3
